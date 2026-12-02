@@ -1,0 +1,18 @@
+[general]
+name=QDrain
+qgisMinimumVersion=3.22
+qgisMaximumVersion=3.99
+description=Urban and highway stormwater drainage network design and hydrodynamic modeling in QGIS (with built-in SWMM engine, DEM elevation sampling, ANA/SGB IDF spatial lookup, DNIT standards, channels, stepped chutes, and multilingual UI: PT/EN/ES).
+version=1.2.0
+author=Matheus Mendonca
+email=contato@alijoengenharia.com.br
+about=QDrain is a QGIS plugin for urban and road stormwater micro/meso-drainage design, matching the visual workflow of QWater and QEsg. Features built-in pure-Python SWMM hydrodynamic simulation, DEM (.tif/.ecw) elevation extraction, automated or freehand catchment delineation, spatial IDF lookup (ANA/SGB/IDF-BR), commercial catalogs (Concrete/HDPE/PVC pipes, half-round/rectangular/trapezoidal channels, stepped chutes, curb/grate inlets, DNIT manholes with integrated grates), DXF longitudinal profile export, and multilingual interface (Portugues, English, Espanol).
+tracker=https://github.com/qdrain-qgis/qdrain/issues
+repository=https://github.com/qdrain-qgis/qdrain
+homepage=https://github.com/qdrain-qgis/qdrain
+category=Plugins
+tags=drainage,drenagem,drenaje,hydrology,hidrologia,swmm,stormwater,pluvial,qwater,qesg,idf
+icon=icon.svg
+experimental=False
+deprecated=False
+hasProcessingProvider=yes
